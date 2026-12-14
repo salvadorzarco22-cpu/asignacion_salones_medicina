@@ -1,49 +1,87 @@
 /* ==========================================================================
-   base.css - Variables globales, paleta institucional y estilos base
+   base.css - Variables globales, paleta institucional UAEMex y estilos base
    ========================================================================== */
 
 :root {
-  /* Paleta institucional de la Facultad */
-  --color-institucional: #00693e;
-  --color-institucional-oscuro: #004d2d;
-  --color-institucional-suave: #e9f5ee;
-  --color-dorado: #d4a017;
-  --color-dorado-claro: #f3cf5b;
+  /* Paleta institucional UAEMex · Facultad de Medicina */
+  --color-institucional: #005c37;
+  --color-institucional-oscuro: #004227;
+  --color-institucional-profundo: #00311d;
+  --color-institucional-suave: #ebf6f0;
+  --color-institucional-borde: #bfe0cd;
 
-  /* Colores obligatorios por Licenciatura */
-  --color-med: #1a1a1a;
-  --color-med-fondo: #f0f0f0;
-  --color-nut: #1b7a43;
-  --color-nut-fondo: #e8f5ee;
+  /* Oro Institucional UAEMex */
+  --color-oro: #b58500;
+  --color-oro-medio: #c89b1e;
+  --color-oro-oscuro: #8a6400;
+  --color-oro-brillo: #e5be4b;
+  --color-oro-suave: #fdf6dc;
+  --color-oro-borde: #e5c96b;
+  --color-dorado: var(--color-oro-medio);
+  --color-dorado-claro: var(--color-oro-brillo);
+
+  /* Colores por Licenciatura */
+  /* Médico Cirujano · Oro UAEMex */
+  --color-med: #b58500;
+  --color-med-oscuro: #8c6500;
+  --color-med-texto: #3d2b00;
+  --color-med-subtexto: #6b4e08;
+  --color-med-fondo: #fef8e2;
+  --color-med-fondo-2: #faecc0;
+  --color-med-borde: #dfc05c;
+
+  /* Nutrición · Verde Esmeralda */
+  --color-nut: #16794b;
+  --color-nut-oscuro: #0f5a37;
+  --color-nut-texto: #0d3a24;
+  --color-nut-subtexto: #235e40;
+  --color-nut-fondo: #ecf8f1;
+  --color-nut-fondo-2: #d8f0e2;
+  --color-nut-borde: #9ed7b7;
+
+  /* Bioingeniería Médica · Azul Zafiro */
   --color-bio: #1565c0;
-  --color-bio-fondo: #e8f1fc;
+  --color-bio-oscuro: #0d47a1;
+  --color-bio-texto: #0d2b52;
+  --color-bio-subtexto: #244b7a;
+  --color-bio-fondo: #edf4fe;
+  --color-bio-fondo-2: #dae8fc;
+  --color-bio-borde: #a0c4f2;
 
-  /* Superficies y texto */
-  --fondo-app: #f4f6f5;
+  /* Superficies y tipografía */
+  --fondo-app: #f5f6f2;
   --fondo-tarjeta: #ffffff;
-  --fondo-sutil: #f9fafb;
-  --texto-principal: #1f2933;
-  --texto-secundario: #52606d;
-  --borde-suave: #d9e2ec;
-  --borde-medio: #bcccdc;
+  --fondo-sutil: #f8faf8;
+  --texto-principal: #16231d;
+  --texto-secundario: #52635b;
+  --texto-terciario: #788880;
+  --borde-suave: #e2e8e4;
+  --borde-medio: #c9d5ce;
 
-  /* Estados de validación y botones */
+  /* Estados de validación */
   --color-error: #b91c1c;
   --color-error-fondo: #fef2f2;
-  --color-alerta: #b45309;
+  --color-alerta: #a16207;
   --color-alerta-fondo: #fffbeb;
-  --color-exito: #15803d;
-  --color-exito-fondo: #f0fdf4;
+  --color-exito: #157347;
+  --color-exito-fondo: #ecfdf3;
 
-  /* Sombras y radios */
-  --sombra-suave: 0 2px 6px rgba(15, 23, 42, 0.08);
-  --sombra-media: 0 10px 25px rgba(15, 23, 42, 0.14);
-  --radio-pequeno: 6px;
-  --radio-medio: 10px;
-  --radio-grande: 14px;
+  /* Sombras refinadas por capas */
+  --sombra-xs: 0 1px 2px rgba(10, 32, 22, 0.05);
+  --sombra-suave: 0 1px 3px rgba(10, 32, 22, 0.06), 0 6px 18px rgba(10, 32, 22, 0.045);
+  --sombra-media: 0 12px 32px rgba(10, 32, 22, 0.14), 0 2px 6px rgba(10, 32, 22, 0.06);
+  --sombra-modal: 0 24px 60px rgba(6, 24, 16, 0.28), 0 4px 14px rgba(6, 24, 16, 0.1);
+
+  /* Radios */
+  --radio-pequeno: 8px;
+  --radio-medio: 12px;
+  --radio-grande: 16px;
+  --radio-pildora: 999px;
 
   /* Tipografía */
-  --fuente-principal: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --fuente-principal: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --transicion-rapida: 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+  --transicion-suave: 0.24s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 *,
@@ -59,9 +97,15 @@ body {
   min-height: 100%;
   font-family: var(--fuente-principal);
   font-size: 14px;
-  line-height: 1.45;
+  line-height: 1.5;
   color: var(--texto-principal);
   background-color: var(--fondo-app);
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(181, 133, 0, 0.055), transparent 36%),
+    radial-gradient(circle at 92% 10%, rgba(0, 92, 55, 0.055), transparent 38%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 h1,
@@ -82,22 +126,49 @@ button {
   cursor: pointer;
 }
 
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-oro-medio);
+  outline-offset: 2px;
+}
+
 .oculto {
   display: none !important;
 }
 
-/* Botones reutilizables */
+/* Iconos SVG integrados */
+.icono-ui {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.icono-ui-lg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---------------- Botones reutilizables ---------------- */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  padding: 7px 12px;
+  gap: 7px;
+  padding: 8px 14px;
   border-radius: var(--radio-pequeno);
   border: 1px solid transparent;
   font-weight: 600;
   font-size: 13px;
-  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  transition: background-color var(--transicion-rapida),
+              border-color var(--transicion-rapida),
+              color var(--transicion-rapida),
+              box-shadow var(--transicion-rapida),
+              transform 0.1s ease;
   white-space: nowrap;
 }
 
@@ -106,73 +177,106 @@ button {
 }
 
 .btn-primario {
-  background-color: var(--color-institucional);
+  background: linear-gradient(135deg, var(--color-institucional) 0%, var(--color-institucional-oscuro) 100%);
   color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 92, 55, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
 .btn-primario:hover {
-  background-color: var(--color-institucional-oscuro);
+  background: linear-gradient(135deg, #006a3f 0%, var(--color-institucional-oscuro) 100%);
+  box-shadow: 0 4px 12px rgba(0, 92, 55, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
 }
 
 .btn-secundario {
   background-color: #ffffff;
   color: var(--texto-principal);
   border-color: var(--borde-medio);
+  box-shadow: var(--sombra-xs);
 }
 
 .btn-secundario:hover {
-  background-color: #f1f5f9;
+  background-color: #f4f7f5;
+  border-color: #aebfb5;
 }
 
 .btn-acento {
-  background-color: #fff8e1;
-  color: #7c5800;
-  border-color: #e0b94a;
+  background: linear-gradient(135deg, var(--color-oro-medio) 0%, var(--color-oro) 100%);
+  color: #ffffff;
+  border-color: var(--color-oro-oscuro);
+  box-shadow: 0 2px 6px rgba(181, 133, 0, 0.24);
 }
 
 .btn-acento:hover {
-  background-color: #fef0c3;
+  background: linear-gradient(135deg, #d4a626 0%, var(--color-oro) 100%);
+  box-shadow: 0 4px 12px rgba(181, 133, 0, 0.32);
+  transform: translateY(-1px);
 }
 
 .btn-impresion {
-  background-color: #1f2933;
+  background: linear-gradient(135deg, var(--color-oro-medio) 0%, var(--color-oro) 100%);
   color: #ffffff;
+  border-color: rgba(255, 232, 160, 0.35);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
 .btn-impresion:hover {
-  background-color: #0f172a;
+  background: linear-gradient(135deg, #d7a828 0%, #b88800 100%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.26);
+  transform: translateY(-1px);
 }
 
 .btn-impresion-secundario {
-  background-color: #f8fafc;
-  color: #1f2933;
-  border-color: #94a3b8;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.26);
+  backdrop-filter: blur(6px);
 }
 
 .btn-impresion-secundario:hover {
-  background-color: #e2e8f0;
+  background-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.42);
 }
 
-.btn-peligro {
-  background-color: var(--color-error);
+.btn-cabecera-sutil {
+  background-color: rgba(255, 255, 255, 0.11);
+  color: #f4faf6;
+  border-color: rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(6px);
+}
+
+.btn-cabecera-sutil:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(229, 190, 75, 0.55);
   color: #ffffff;
 }
 
+.btn-peligro {
+  background-color: #fff5f5;
+  color: var(--color-error);
+  border-color: #fecaca;
+}
+
 .btn-peligro:hover {
-  background-color: #991b1b;
+  background-color: var(--color-error);
+  border-color: var(--color-error);
+  color: #ffffff;
 }
 
 .btn-icono {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   padding: 0;
   background-color: #ffffff;
   border-color: var(--borde-medio);
   color: var(--texto-principal);
+  box-shadow: var(--sombra-xs);
 }
 
 .btn-icono:hover {
-  background-color: #f1f5f9;
+  background-color: var(--color-institucional-suave);
+  border-color: var(--color-institucional-borde);
+  color: var(--color-institucional);
 }
 
 .btn-enlace {
@@ -184,47 +288,60 @@ button {
   padding: 2px 6px;
 }
 
-/* Etiquetas de licenciatura */
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+/* ---------------- Etiquetas y muestras de licenciatura ---------------- */
 .etiqueta-licenciatura {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 2px 7px;
-  border-radius: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.05em;
   color: #ffffff;
+  line-height: 1.1;
 }
 
 .etiqueta-licenciatura.lic-medicina {
-  background-color: var(--color-med);
+  background: linear-gradient(135deg, var(--color-oro-medio) 0%, var(--color-oro-oscuro) 100%);
+  box-shadow: 0 1px 2px rgba(138, 100, 0, 0.25);
 }
 
 .etiqueta-licenciatura.lic-nutricion {
-  background-color: var(--color-nut);
+  background: linear-gradient(135deg, #1b8c57 0%, var(--color-nut) 100%);
+  box-shadow: 0 1px 2px rgba(22, 121, 75, 0.22);
 }
 
 .etiqueta-licenciatura.lic-bioingenieria {
-  background-color: var(--color-bio);
+  background: linear-gradient(135deg, #1e74d4 0%, var(--color-bio) 100%);
+  box-shadow: 0 1px 2px rgba(21, 101, 192, 0.22);
 }
 
 .muestra-color {
   display: inline-block;
-  width: 12px;
-  height: 12px;
-  border-radius: 3px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
   vertical-align: middle;
+  flex-shrink: 0;
 }
 
 .color-med {
-  background-color: var(--color-med);
+  background: linear-gradient(135deg, var(--color-oro-brillo) 0%, var(--color-oro) 100%);
+  box-shadow: 0 0 0 2px rgba(181, 133, 0, 0.2);
 }
 
 .color-nut {
-  background-color: var(--color-nut);
+  background: linear-gradient(135deg, #27a368 0%, var(--color-nut) 100%);
+  box-shadow: 0 0 0 2px rgba(22, 121, 75, 0.18);
 }
 
 .color-bio {
-  background-color: var(--color-bio);
+  background: linear-gradient(135deg, #3b8be3 0%, var(--color-bio) 100%);
+  box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.18);
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Asignación de Salones · Facultad de Medicina</title>
+  <title>Asignación de Salones · Facultad de Medicina UAEMex</title>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/print.css" media="print">
@@ -21,7 +21,7 @@
 </head>
 <body>
   <div id="aplicacion-pantalla" class="aplicacion-pantalla">
-    <!-- Barra superior de herramientas y guardado local automático -->
+    <!-- Barra superior institucional UAEMex -->
     <header class="barra-superior">
       <div class="barra-identidad">
         <img
@@ -31,13 +31,20 @@
           onerror="this.style.display='none'"
         >
         <div class="titulos-app">
+          <span class="eyebrow-institucional">UAEMex · Facultad de Medicina</span>
           <h1>Asignación de Salones</h1>
-          <p class="subtitulo-app">Facultad de Medicina · Medicina, Nutrición y Bioingeniería</p>
+          <p class="subtitulo-app">Médico Cirujano, Nutrición y Bioingeniería Médica</p>
         </div>
       </div>
 
       <div class="barra-estado-archivo">
         <div class="insignia-version" title="Periodo o semestre actual">
+          <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
           <span class="etiqueta-suave">Periodo:</span>
           <strong id="indicador-version">2027-A</strong>
         </div>
@@ -48,16 +55,33 @@
 
       <div class="barra-acciones">
         <div class="grupo-botones" aria-label="Gestión del periodo">
-          <button type="button" id="btn-gestionar-periodo" class="btn btn-secundario" title="Cambiar el nombre del periodo o iniciar un semestre en blanco">
+          <button type="button" id="btn-gestionar-periodo" class="btn btn-cabecera-sutil" title="Cambiar el nombre del periodo o iniciar un semestre en blanco">
+            <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+            </svg>
             Cambiar / Nuevo semestre
           </button>
         </div>
 
+        <span class="separador-acciones" aria-hidden="true"></span>
+
         <div class="grupo-botones" aria-label="Impresión y exportación a PDF">
           <button type="button" id="btn-imprimir-salon" class="btn btn-impresion" title="Imprimir o guardar en PDF el horario del salón seleccionado">
-            Imprimir hoja de horarios
+            <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Imprimir salón
           </button>
           <button type="button" id="btn-imprimir-todos" class="btn btn-impresion-secundario" title="Imprimir todos los salones (1 salón por página)">
+            <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
             Imprimir todas las hojas
           </button>
         </div>
@@ -68,26 +92,43 @@
     <nav class="barra-navegacion" aria-label="Vistas principales">
       <div class="pestanas" role="tablist">
         <button type="button" class="pestana activa" role="tab" aria-selected="true" data-vista="mapa" id="tab-mapa">
+          <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+            <line x1="8" y1="2" x2="8" y2="18"></line>
+            <line x1="16" y1="6" x2="16" y2="22"></line>
+          </svg>
           Mapa de Salones
         </button>
         <button type="button" class="pestana" role="tab" aria-selected="false" data-vista="horario" id="tab-horario">
+          <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
           Horario por Salón
         </button>
         <button type="button" class="pestana" role="tab" aria-selected="false" data-vista="general" id="tab-general">
+          <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
           Vista General
         </button>
       </div>
 
       <div class="leyenda-licenciaturas" aria-label="Código de colores por licenciatura">
-        <span class="item-leyenda">
+        <span class="item-leyenda item-leyenda-med">
           <span class="muestra-color color-med"></span>
           <strong>MED</strong> Médico Cirujano
         </span>
-        <span class="item-leyenda">
+        <span class="item-leyenda item-leyenda-nut">
           <span class="muestra-color color-nut"></span>
           <strong>NUT</strong> Nutrición
         </span>
-        <span class="item-leyenda">
+        <span class="item-leyenda item-leyenda-bio">
           <span class="muestra-color color-bio"></span>
           <strong>BIO</strong> Bioingeniería Médica
         </span>
@@ -107,25 +148,41 @@
         <div class="barra-herramientas-vista">
           <div class="controles-filtro">
             <label class="campo-inline">
-              <span>Buscar salón:</span>
-              <input type="search" id="buscador-salon-mapa" placeholder="Ej. Aula 6, Auditorio, Digital...">
+              <span class="campo-busqueda-icono">
+                <svg class="icono-ui icono-busqueda" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" id="buscador-salon-mapa" placeholder="Buscar salón (Ej. Aula 6, Auditorio, Digital)...">
+              </span>
             </label>
-            <label class="campo-inline">
-              <span>Piso / Edificio:</span>
-              <select id="filtro-piso-mapa">
-                <option value="todos">Todos los niveles</option>
-                <option value="Planta Baja">Edificio B · Planta Baja</option>
-                <option value="Primer Piso">Edificio B · Primer Piso</option>
-                <option value="Segundo Piso">Edificio B · Segundo Piso</option>
-                <option value="Edificio C">Edificio C</option>
-              </select>
-            </label>
+
+            <div class="filtros-piso-rapidos" role="group" aria-label="Filtrar por piso o edificio">
+              <button type="button" class="btn-piso-rapido activo" data-piso="todos">Todos</button>
+              <button type="button" class="btn-piso-rapido" data-piso="Planta Baja">Planta Baja</button>
+              <button type="button" class="btn-piso-rapido" data-piso="Primer Piso">1.er Piso</button>
+              <button type="button" class="btn-piso-rapido" data-piso="Segundo Piso">2.º Piso</button>
+              <button type="button" class="btn-piso-rapido" data-piso="Edificio C">Edificio C</button>
+            </div>
+
+            <select id="filtro-piso-mapa" class="select-piso-oculto-visual" aria-label="Piso o edificio">
+              <option value="todos">Todos los niveles</option>
+              <option value="Planta Baja">Edificio B · Planta Baja</option>
+              <option value="Primer Piso">Edificio B · Primer Piso</option>
+              <option value="Segundo Piso">Edificio B · Segundo Piso</option>
+              <option value="Edificio C">Edificio C</option>
+            </select>
           </div>
           <div id="resumen-mapa" class="resumen-chip"></div>
         </div>
 
         <p class="ayuda-mapa">
-          Haz clic sobre cualquier salón o auditorio en el plano para abrir y editar su horario semanal (lunes a sábado).
+          <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <span>Haz clic sobre cualquier salón o auditorio en el plano para abrir y gestionar su horario semanal (lunes a sábado).</span>
         </p>
 
         <div class="marco-mapa">
@@ -139,32 +196,49 @@
         <div class="barra-herramientas-vista barra-horario">
           <div class="controles-salon">
             <button type="button" id="btn-volver-mapa" class="btn btn-secundario">
-              &larr; Volver al mapa
+              <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              Mapa
             </button>
-            <button type="button" id="btn-salon-anterior" class="btn btn-icono" title="Salón anterior" aria-label="Salón anterior">
-              &#9664;
-            </button>
-            <label class="campo-inline">
-              <span>Salón:</span>
-              <select id="selector-salon"></select>
-            </label>
-            <button type="button" id="btn-salon-siguiente" class="btn btn-icono" title="Salón siguiente" aria-label="Salón siguiente">
-              &#9654;
-            </button>
+
+            <div class="grupo-selector-salon">
+              <button type="button" id="btn-salon-anterior" class="btn btn-icono" title="Salón anterior" aria-label="Salón anterior">
+                <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <label class="campo-inline">
+                <select id="selector-salon" aria-label="Seleccionar salón"></select>
+              </label>
+              <button type="button" id="btn-salon-siguiente" class="btn btn-icono" title="Salón siguiente" aria-label="Salón siguiente">
+                <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+
             <span id="info-salon-actual" class="insignia-ubicacion"></span>
             <span id="badge-foro-salon" class="badge-foro oculto"></span>
           </div>
 
           <div class="controles-horario-acciones">
-            <label class="campo-inline">
-              <span>Bloques:</span>
-              <select id="selector-intervalo">
-                <option value="60">1 hora</option>
-                <option value="30">30 minutos</option>
-              </select>
-            </label>
+            <div class="control-segmentado" role="group" aria-label="Intervalo de horario">
+              <button type="button" class="btn-segmento activo" data-intervalo="60">1 hora</button>
+              <button type="button" class="btn-segmento" data-intervalo="30">30 min</button>
+            </div>
+            <select id="selector-intervalo" class="select-piso-oculto-visual" aria-label="Bloques de tiempo">
+              <option value="60">1 hora</option>
+              <option value="30">30 minutos</option>
+            </select>
+
             <button type="button" id="btn-agregar-clase" class="btn btn-primario">
-              + Agregar clase
+              <svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              Agregar clase
             </button>
           </div>
         </div>
@@ -194,7 +268,7 @@
               <span>Licenciatura</span>
               <select id="filtro-general-licenciatura">
                 <option value="todas">Todas</option>
-                <option value="medicina">Medicina (MED)</option>
+                <option value="medicina">Médico Cirujano (MED)</option>
                 <option value="nutricion">Nutrición (NUT)</option>
                 <option value="bioingenieria">Bioingeniería (BIO)</option>
               </select>
@@ -285,14 +359,37 @@
             <input type="text" id="campo-grupo" list="lista-grupos" placeholder="Ej. 101" required autocomplete="off">
           </label>
 
-          <label class="campo-formulario campo-ancho">
+          <div class="campo-formulario campo-ancho">
             <span>Licenciatura *</span>
-            <select id="campo-licenciatura" required>
-              <option value="medicina">Médico Cirujano (MED · Negro)</option>
+            <div class="selector-lic-visual" role="group" aria-label="Seleccionar licenciatura">
+              <button type="button" class="opcion-lic-btn lic-medicina activa" data-lic="medicina">
+                <span class="opcion-lic-cabecera">
+                  <span class="muestra-color color-med"></span>
+                  MED · Oro UAEMex
+                </span>
+                <span class="opcion-lic-nombre">Médico Cirujano</span>
+              </button>
+              <button type="button" class="opcion-lic-btn lic-nutricion" data-lic="nutricion">
+                <span class="opcion-lic-cabecera">
+                  <span class="muestra-color color-nut"></span>
+                  NUT · Verde
+                </span>
+                <span class="opcion-lic-nombre">Nutrición</span>
+              </button>
+              <button type="button" class="opcion-lic-btn lic-bioingenieria" data-lic="bioingenieria">
+                <span class="opcion-lic-cabecera">
+                  <span class="muestra-color color-bio"></span>
+                  BIO · Azul
+                </span>
+                <span class="opcion-lic-nombre">Bioingeniería Médica</span>
+              </button>
+            </div>
+            <select id="campo-licenciatura" class="select-lic-oculto" required>
+              <option value="medicina">Médico Cirujano (MED · Oro UAEMex)</option>
               <option value="nutricion">Nutrición (NUT · Verde)</option>
               <option value="bioingenieria">Bioingeniería Médica (BIO · Azul)</option>
             </select>
-          </label>
+          </div>
         </div>
 
         <div id="alertas-validacion" class="alertas-validacion oculto" aria-live="polite"></div>

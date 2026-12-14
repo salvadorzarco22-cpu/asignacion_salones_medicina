@@ -76,7 +76,7 @@ Sirve para **empezar un semestre desde cero** con todos los salones vacíos. Te 
    - **Hora de inicio** y **Hora de fin** (entre `07:00` y `19:00`).
    - **Materia**, **Maestro** y **Grupo** (al escribir, el autocompletado te sugerirá materias, maestros y grupos que ya hayas capturado antes).
    - **Licenciatura** (asigna color y etiqueta automáticos):
-     - **Médico Cirujano (`MED`)**: Negro
+     - **Médico Cirujano (`MED`)**: Oro UAEMex
      - **Nutrición (`NUT`)**: Verde
      - **Bioingeniería Médica (`BIO`)**: Azul
 5. Haz clic en **Guardar clase**.

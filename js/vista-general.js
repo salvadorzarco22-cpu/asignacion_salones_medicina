@@ -120,16 +120,16 @@
     });
 
     const tarjetas = [
-      { etiqueta: 'Clases registradas', valor: todas.length },
-      { etiqueta: 'Salones con horario', valor: salonesOcupados + ' / ' + Config.SALONES.length },
-      { etiqueta: 'Medicina (MED)', valor: conteoLic.medicina },
-      { etiqueta: 'Nutrición (NUT)', valor: conteoLic.nutricion },
-      { etiqueta: 'Bioingeniería (BIO)', valor: conteoLic.bioingenieria }
+      { etiqueta: 'Clases registradas', valor: todas.length, claseKpi: 'kpi-total' },
+      { etiqueta: 'Salones con horario', valor: salonesOcupados + ' / ' + Config.SALONES.length, claseKpi: 'kpi-salones' },
+      { etiqueta: 'Médico Cirujano (MED)', valor: conteoLic.medicina, claseKpi: 'kpi-med' },
+      { etiqueta: 'Nutrición (NUT)', valor: conteoLic.nutricion, claseKpi: 'kpi-nut' },
+      { etiqueta: 'Bioingeniería (BIO)', valor: conteoLic.bioingenieria, claseKpi: 'kpi-bio' }
     ];
 
     resumenEl.innerHTML = tarjetas.map(function (t) {
       return (
-        '<div class="tarjeta-estadistica">' +
+        '<div class="tarjeta-estadistica ' + t.claseKpi + '">' +
           '<div class="tarjeta-estadistica-etiqueta">' + Config.escaparHtml(t.etiqueta) + '</div>' +
           '<div class="tarjeta-estadistica-valor">' + Config.escaparHtml(t.valor) + '</div>' +
         '</div>'
@@ -168,18 +168,18 @@
       fila.innerHTML =
         '<td><strong>' + Config.escaparHtml(salon ? salon.nombre : clase.salonId) + '</strong></td>' +
         '<td>' + Config.escaparHtml(clase.dia) + '</td>' +
-        '<td>' + Config.escaparHtml(clase.horaInicio + '–' + clase.horaFin) + '</td>' +
+        '<td class="celda-horario-tabular">' + Config.escaparHtml(clase.horaInicio + '–' + clase.horaFin) + '</td>' +
         '<td><span class="etiqueta-licenciatura ' + lic.claseCss + '">' + Config.escaparHtml(lic.etiqueta) + '</span></td>' +
-        '<td>' + Config.escaparHtml(clase.materia) + '</td>' +
+        '<td><strong>' + Config.escaparHtml(clase.materia) + '</strong></td>' +
         '<td>' + Config.escaparHtml(clase.maestro) + '</td>' +
         '<td>' + Config.escaparHtml(clase.grupo) + '</td>' +
-        '<td></td>';
+        '<td class="celda-acciones-tabla"></td>';
 
       const celdaAcciones = fila.lastElementChild;
 
       const btnVer = document.createElement('button');
       btnVer.type = 'button';
-      btnVer.className = 'btn btn-secundario';
+      btnVer.className = 'btn btn-secundario btn-sm';
       btnVer.textContent = 'Ver salón';
       btnVer.style.marginRight = '6px';
       btnVer.addEventListener('click', function () {
@@ -189,7 +189,7 @@
 
       const btnEditar = document.createElement('button');
       btnEditar.type = 'button';
-      btnEditar.className = 'btn btn-secundario';
+      btnEditar.className = 'btn btn-secundario btn-sm';
       btnEditar.textContent = 'Editar';
       btnEditar.addEventListener('click', function () {
         AppSalones.VistaHorario.abrirModalEditarClase(clase);

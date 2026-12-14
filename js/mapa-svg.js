@@ -401,8 +401,8 @@
         const bx = Number(nodo.getAttribute('data-bx')) || 0;
         const by = Number(nodo.getAttribute('data-by')) || 0;
         const colores = {
-          medicina: '#1a1a1a',
-          nutricion: '#1b7a43',
+          medicina: '#c89b1e',
+          nutricion: '#16794b',
           bioingenieria: '#1565c0'
         };
 
@@ -411,7 +411,7 @@
             cx: bx + 14 + indice * 13,
             cy: by + 15,
             r: 5,
-            fill: colores[lic] || '#1a1a1a',
+            fill: colores[lic] || '#c89b1e',
             stroke: '#ffffff',
             'stroke-width': 1.5
           });

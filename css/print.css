@@ -17,6 +17,7 @@
   html,
   body {
     background: #ffffff !important;
+    background-image: none !important;
     color: #000000 !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -56,17 +57,17 @@
     break-after: auto;
   }
 
-  /* Encabezado amplio estilo letrero de puerta */
+  /* Encabezado amplio estilo letrero institucional UAEMex */
   .encabezado-impresion {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    border-top: 4px solid #00693e;
-    border-bottom: 2.5px solid #d4a017;
+    border-top: 4px solid #005c37;
+    border-bottom: 2.5px solid #b58500;
     padding: 6px 8px;
     margin-bottom: 5px;
-    background-color: #f8fbf9;
+    background-color: #f7faf8;
   }
 
   .encabezado-impresion-izq {
@@ -86,7 +87,7 @@
   .kicker-facultad {
     font-size: 8.5pt;
     font-weight: 800;
-    color: #00693e;
+    color: #005c37;
     letter-spacing: 0.8px;
     text-transform: uppercase;
     margin: 0 0 1px;
@@ -163,14 +164,16 @@
     letter-spacing: 0.4px;
   }
 
+  /* Oro UAEMex para Médico Cirujano */
   .badge-print.lic-medicina {
-    background-color: #1a1a1a;
-    border: 1px solid #000000;
+    background-color: #b58500;
+    border: 1px solid #8a6400;
+    color: #ffffff;
   }
 
   .badge-print.lic-nutricion {
-    background-color: #1b7a43;
-    border: 1px solid #0f4d29;
+    background-color: #16794b;
+    border: 1px solid #0f5232;
   }
 
   .badge-print.lic-bioingenieria {
@@ -189,7 +192,7 @@
     width: 100%;
     border-collapse: collapse;
     table-layout: fixed;
-    border: 2px solid #00693e;
+    border: 2px solid #005c37;
   }
 
   .tabla-impresion th,
@@ -208,13 +211,13 @@
   }
 
   .tabla-impresion thead th {
-    background-color: #00693e;
+    background-color: #005c37;
     color: #ffffff;
     font-weight: 800;
     font-size: 9.5pt;
     letter-spacing: 0.3px;
     padding: 4px 2px;
-    border-color: #004d2d;
+    border-color: #004227;
   }
 
   .tabla-impresion .col-hora {
@@ -241,14 +244,15 @@
     padding: 4px 5px;
   }
 
+  /* Celda Oro UAEMex para Médico Cirujano */
   .celda-clase-print.lic-medicina {
-    background-color: #ececec;
-    border-left: 5px solid #1a1a1a;
+    background-color: #fdf4d4;
+    border-left: 5px solid #b58500;
   }
 
   .celda-clase-print.lic-nutricion {
-    background-color: #e6f4ec;
-    border-left: 5px solid #1b7a43;
+    background-color: #e6f5ec;
+    border-left: 5px solid #16794b;
   }
 
   .celda-clase-print.lic-bioingenieria {
@@ -273,7 +277,7 @@
   .print-clase-titulo {
     font-weight: 900;
     font-size: 9.5pt;
-    color: #000000;
+    color: #16231d;
     line-height: 1.15;
     margin-bottom: 2px;
   }

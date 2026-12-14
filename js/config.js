@@ -18,14 +18,14 @@
       clave: 'medicina',
       nombre: 'Médico Cirujano',
       etiqueta: 'MED',
-      color: '#1a1a1a',
+      color: '#b58500',
       claseCss: 'lic-medicina'
     },
     nutricion: {
       clave: 'nutricion',
       nombre: 'Nutrición',
       etiqueta: 'NUT',
-      color: '#1b7a43',
+      color: '#16794b',
       claseCss: 'lic-nutricion'
     },
     bioingenieria: {

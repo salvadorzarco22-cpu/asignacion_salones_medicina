@@ -29,10 +29,32 @@
       buscadorEl.addEventListener('input', aplicarFiltrosMapa);
     }
     if (filtroPisoEl) {
-      filtroPisoEl.addEventListener('change', aplicarFiltrosMapa);
+      filtroPisoEl.addEventListener('change', function () {
+        sincronizarBotonesPiso(filtroPisoEl.value);
+        aplicarFiltrosMapa();
+      });
     }
 
+    const botonesPiso = document.querySelectorAll('.btn-piso-rapido');
+    botonesPiso.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const piso = btn.getAttribute('data-piso') || 'todos';
+        if (filtroPisoEl) {
+          filtroPisoEl.value = piso;
+        }
+        sincronizarBotonesPiso(piso);
+        aplicarFiltrosMapa();
+      });
+    });
+
     actualizar();
+  }
+
+  function sincronizarBotonesPiso(pisoActivo) {
+    const botonesPiso = document.querySelectorAll('.btn-piso-rapido');
+    botonesPiso.forEach(function (btn) {
+      btn.classList.toggle('activo', btn.getAttribute('data-piso') === pisoActivo);
+    });
   }
 
   function conectarEventosMapa() {

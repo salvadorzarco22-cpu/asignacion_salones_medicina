@@ -136,6 +136,26 @@
       });
     }
 
+    const botonesSegmento = document.querySelectorAll('.btn-segmento');
+    botonesSegmento.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const intervalo = btn.getAttribute('data-intervalo') || '60';
+        AppSalones.Estado.cambiarIntervalo(intervalo);
+      });
+    });
+
+    const botonesLic = document.querySelectorAll('.opcion-lic-btn');
+    botonesLic.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const lic = btn.getAttribute('data-lic') || 'medicina';
+        if (campoLicenciaturaEl) {
+          campoLicenciaturaEl.value = lic;
+        }
+        sincronizarSelectorLicVisual(lic);
+        evaluarValidacionEnVivo();
+      });
+    });
+
     if (btnAgregar) {
       btnAgregar.addEventListener('click', function () {
         abrirModalNuevaClase(AppSalones.Estado.datos.salonSeleccionado, 'Lunes', '08:00');
@@ -198,6 +218,7 @@
 
     if (selectorSalonEl) selectorSalonEl.value = salon.id;
     if (selectorIntervaloEl) selectorIntervaloEl.value = String(estado.intervaloMinutos);
+    sincronizarBotonesIntervalo(String(estado.intervaloMinutos));
 
     const clasesSalon = AppSalones.Estado.obtenerClasesPorSalon(salon.id);
     if (infoSalonEl) {
@@ -206,6 +227,20 @@
     actualizarBadgeForo(badgeForoSalonEl, salon);
 
     renderizarCuadricula(salon, clasesSalon, estado.intervaloMinutos);
+  }
+
+  function sincronizarBotonesIntervalo(valorIntervalo) {
+    const botonesSegmento = document.querySelectorAll('.btn-segmento');
+    botonesSegmento.forEach(function (btn) {
+      btn.classList.toggle('activo', btn.getAttribute('data-intervalo') === valorIntervalo);
+    });
+  }
+
+  function sincronizarSelectorLicVisual(claveLic) {
+    const botonesLic = document.querySelectorAll('.opcion-lic-btn');
+    botonesLic.forEach(function (btn) {
+      btn.classList.toggle('activa', btn.getAttribute('data-lic') === claveLic);
+    });
   }
 
   function actualizarBadgeForo(elemento, salon) {
@@ -223,10 +258,10 @@
     if (!contenedorCuadriculaEl) return;
     const Config = AppSalones.Config;
     const dias = Config.DIAS_SEMANA;
-    const totalFilasMediaHora = (Config.HORA_FIN_MINUTOS - Config.HORA_INICIO_MINUTOS) / 30; // 28
+    const totalFilasMediaHora = (Config.HORA_FIN_MINUTOS - Config.HORA_INICIO_MINUTOS) / 30; // 24
     const paso = intervaloMinutos === 30 ? 30 : 60;
     const cantidadSlots = (Config.HORA_FIN_MINUTOS - Config.HORA_INICIO_MINUTOS) / paso;
-    const altoSlot = paso === 30 ? '28px' : '48px';
+    const altoSlot = paso === 30 ? '34px' : '62px';
 
     const rejilla = document.createElement('div');
     rejilla.className = 'horario-semanal';
@@ -310,7 +345,7 @@
         bloque.innerHTML =
           '<div class="bloque-clase-cabecera">' +
             '<span class="bloque-clase-badge">' + Config.escaparHtml(lic.etiqueta) + '</span>' +
-            '<span>' + Config.escaparHtml(clase.horaInicio + '–' + clase.horaFin) + '</span>' +
+            '<span class="bloque-clase-hora">' + Config.escaparHtml(clase.horaInicio + '–' + clase.horaFin) + '</span>' +
           '</div>' +
           '<div class="bloque-clase-materia">' + Config.escaparHtml(clase.materia) + '</div>' +
           '<div class="bloque-clase-detalle">' +
@@ -361,6 +396,7 @@
     campoMaestroEl.value = '';
     campoGrupoEl.value = '';
     campoLicenciaturaEl.value = 'medicina';
+    sincronizarSelectorLicVisual('medicina');
 
     tituloModalEl.textContent = 'Agregar clase';
     btnEliminarEl.classList.add('oculto');
@@ -382,6 +418,7 @@
     campoMaestroEl.value = clase.maestro;
     campoGrupoEl.value = clase.grupo;
     campoLicenciaturaEl.value = clase.licenciatura;
+    sincronizarSelectorLicVisual(clase.licenciatura);
 
     tituloModalEl.textContent = 'Editar clase';
     btnEliminarEl.classList.remove('oculto');
