@@ -1,0 +1,306 @@
+/* ==========================================================================
+   print.css - Hoja tamaño carta vertical de página completa para puertas
+   ========================================================================== */
+
+@page {
+  size: letter portrait;
+  margin: 8mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+  }
+
+  /* Ocultar interfaz interactiva en pantalla */
+  #aplicacion-pantalla,
+  .modal-fondo,
+  .contenedor-notificaciones,
+  .tooltip-mapa {
+    display: none !important;
+  }
+
+  /* Mostrar únicamente el área de impresión */
+  #area-impresion {
+    display: block !important;
+    width: 100%;
+  }
+
+  .hoja-impresion-salon {
+    page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    width: 100%;
+    min-height: 254mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+  }
+
+  .hoja-impresion-salon:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* Encabezado amplio estilo letrero de puerta */
+  .encabezado-impresion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 4px solid #00693e;
+    border-bottom: 2.5px solid #d4a017;
+    padding: 6px 8px;
+    margin-bottom: 5px;
+    background-color: #f8fbf9;
+  }
+
+  .encabezado-impresion-izq {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .logo-impresion {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .kicker-facultad {
+    font-size: 8.5pt;
+    font-weight: 800;
+    color: #00693e;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin: 0 0 1px;
+  }
+
+  .encabezado-impresion h2 {
+    font-size: 20pt;
+    font-weight: 900;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.1;
+  }
+
+  .badge-foro-print {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background-color: #fee2e2;
+    border: 2px solid #dc2626;
+    color: #b91c1c;
+    font-size: 9pt;
+    font-weight: 900;
+    text-transform: uppercase;
+    vertical-align: middle;
+  }
+
+  .subtitulo-impresion {
+    font-size: 10pt;
+    font-weight: 600;
+    color: #334155;
+    margin: 2px 0 0;
+  }
+
+  .encabezado-impresion-der {
+    text-align: right;
+    font-size: 9pt;
+    line-height: 1.35;
+    flex-shrink: 0;
+    padding-left: 8px;
+    border-left: 1.5px solid #cbd5e1;
+  }
+
+  /* Barra de leyenda clara */
+  .leyenda-impresion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 5px;
+    font-size: 8.5pt;
+    font-weight: 600;
+    padding: 5px 10px;
+    border: 1.5px solid #64748b;
+    border-radius: 4px;
+    background-color: #f8fafc;
+  }
+
+  .leyenda-impresion-items {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .badge-print {
+    display: inline-block;
+    padding: 1px 6px;
+    font-weight: 900;
+    font-size: 7.5pt;
+    color: #ffffff;
+    border-radius: 3px;
+    margin-right: 4px;
+    letter-spacing: 0.4px;
+  }
+
+  .badge-print.lic-medicina {
+    background-color: #1a1a1a;
+    border: 1px solid #000000;
+  }
+
+  .badge-print.lic-nutricion {
+    background-color: #1b7a43;
+    border: 1px solid #0f4d29;
+  }
+
+  .badge-print.lic-bioingenieria {
+    background-color: #1565c0;
+    border: 1px solid #0d3f7a;
+  }
+
+  /* Tabla principal dimensionada para abarcar toda la hoja carta vertical */
+  .contenedor-tabla-print {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tabla-impresion {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    border: 2px solid #00693e;
+  }
+
+  .tabla-impresion th,
+  .tabla-impresion td {
+    border: 1px solid #64748b;
+    padding: 3px 4px;
+    vertical-align: middle;
+    text-align: center;
+    overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .tabla-impresion thead tr {
+    height: 9.5mm;
+  }
+
+  .tabla-impresion thead th {
+    background-color: #00693e;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 9.5pt;
+    letter-spacing: 0.3px;
+    padding: 4px 2px;
+    border-color: #004d2d;
+  }
+
+  .tabla-impresion .col-hora {
+    width: 56px;
+    font-weight: 800;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    font-size: 8.5pt;
+    line-height: 1.15;
+  }
+
+  /* Altura exacta de filas para llenar toda la carta vertical (07:00 a 19:00) */
+  .tabla-impresion.filas-60 tbody tr {
+    height: 17mm;
+  }
+
+  .tabla-impresion.filas-30 tbody tr {
+    height: 8.5mm;
+  }
+
+  .tabla-impresion td.celda-clase-print {
+    text-align: left;
+    vertical-align: top;
+    padding: 4px 5px;
+  }
+
+  .celda-clase-print.lic-medicina {
+    background-color: #ececec;
+    border-left: 5px solid #1a1a1a;
+  }
+
+  .celda-clase-print.lic-nutricion {
+    background-color: #e6f4ec;
+    border-left: 5px solid #1b7a43;
+  }
+
+  .celda-clase-print.lic-bioingenieria {
+    background-color: #e7f0fb;
+    border-left: 5px solid #1565c0;
+  }
+
+  .print-clase-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3px;
+    margin-bottom: 2px;
+  }
+
+  .print-clase-hora {
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #334155;
+  }
+
+  .print-clase-titulo {
+    font-weight: 900;
+    font-size: 9.5pt;
+    color: #000000;
+    line-height: 1.15;
+    margin-bottom: 2px;
+  }
+
+  .print-clase-meta {
+    font-size: 8pt;
+    font-weight: 600;
+    color: #1e293b;
+    line-height: 1.2;
+  }
+
+  .tabla-impresion.filas-30 .print-clase-titulo {
+    font-size: 8.5pt;
+  }
+
+  .tabla-impresion.filas-30 .print-clase-meta {
+    font-size: 7.5pt;
+  }
+
+  .pie-impresion {
+    margin-top: 4px;
+    padding-top: 3px;
+    border-top: 1px solid #cbd5e1;
+    display: flex;
+    justify-content: space-between;
+    font-size: 8pt;
+    font-weight: 600;
+    color: #475569;
+  }
+}

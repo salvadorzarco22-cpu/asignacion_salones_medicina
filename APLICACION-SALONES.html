@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asignación de Salones · Facultad de Medicina</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Scripts cargados en orden estricto sin type="module" para compatibilidad total en file:// -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/mapa-svg.js"></script>
+  <script defer src="js/estado.js"></script>
+  <script defer src="js/validaciones.js"></script>
+  <script defer src="js/vista-mapa.js"></script>
+  <script defer src="js/vista-horario.js"></script>
+  <script defer src="js/vista-general.js"></script>
+  <script defer src="js/impresion.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div id="aplicacion-pantalla" class="aplicacion-pantalla">
+    <!-- Barra superior de herramientas y guardado local automático -->
+    <header class="barra-superior">
+      <div class="barra-identidad">
+        <img
+          src="assets/logo-facultad.png"
+          alt="Logo Facultad de Medicina"
+          class="logo-facultad"
+          onerror="this.style.display='none'"
+        >
+        <div class="titulos-app">
+          <h1>Asignación de Salones</h1>
+          <p class="subtitulo-app">Facultad de Medicina · Medicina, Nutrición y Bioingeniería</p>
+        </div>
+      </div>
+
+      <div class="barra-estado-archivo">
+        <div class="insignia-version" title="Periodo o semestre actual">
+          <span class="etiqueta-suave">Periodo:</span>
+          <strong id="indicador-version">2027-A</strong>
+        </div>
+        <span id="estado-guardado" class="estado-guardado estado-limpio" aria-live="polite">
+          Guardado en este equipo
+        </span>
+      </div>
+
+      <div class="barra-acciones">
+        <div class="grupo-botones" aria-label="Gestión del periodo">
+          <button type="button" id="btn-gestionar-periodo" class="btn btn-secundario" title="Cambiar el nombre del periodo o iniciar un semestre en blanco">
+            Cambiar / Nuevo semestre
+          </button>
+        </div>
+
+        <div class="grupo-botones" aria-label="Impresión y exportación a PDF">
+          <button type="button" id="btn-imprimir-salon" class="btn btn-impresion" title="Imprimir o guardar en PDF el horario del salón seleccionado">
+            Imprimir hoja de horarios
+          </button>
+          <button type="button" id="btn-imprimir-todos" class="btn btn-impresion-secundario" title="Imprimir todos los salones (1 salón por página)">
+            Imprimir todas las hojas
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navegación principal por pestañas y leyenda de licenciaturas -->
+    <nav class="barra-navegacion" aria-label="Vistas principales">
+      <div class="pestanas" role="tablist">
+        <button type="button" class="pestana activa" role="tab" aria-selected="true" data-vista="mapa" id="tab-mapa">
+          Mapa de Salones
+        </button>
+        <button type="button" class="pestana" role="tab" aria-selected="false" data-vista="horario" id="tab-horario">
+          Horario por Salón
+        </button>
+        <button type="button" class="pestana" role="tab" aria-selected="false" data-vista="general" id="tab-general">
+          Vista General
+        </button>
+      </div>
+
+      <div class="leyenda-licenciaturas" aria-label="Código de colores por licenciatura">
+        <span class="item-leyenda">
+          <span class="muestra-color color-med"></span>
+          <strong>MED</strong> Médico Cirujano
+        </span>
+        <span class="item-leyenda">
+          <span class="muestra-color color-nut"></span>
+          <strong>NUT</strong> Nutrición
+        </span>
+        <span class="item-leyenda">
+          <span class="muestra-color color-bio"></span>
+          <strong>BIO</strong> Bioingeniería Médica
+        </span>
+      </div>
+    </nav>
+
+    <!-- Aviso de respaldo recuperado -->
+    <div id="aviso-respaldo" class="aviso-respaldo oculto" role="status">
+      <span id="texto-aviso-respaldo"></span>
+      <button type="button" id="btn-cerrar-aviso-respaldo" class="btn-enlace">Ocultar</button>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="contenedor-principal">
+      <!-- VISTA 1: MAPA INTERACTIVO SVG -->
+      <section id="vista-mapa" class="vista activa" aria-labelledby="tab-mapa">
+        <div class="barra-herramientas-vista">
+          <div class="controles-filtro">
+            <label class="campo-inline">
+              <span>Buscar salón:</span>
+              <input type="search" id="buscador-salon-mapa" placeholder="Ej. Aula 6, Auditorio, Digital...">
+            </label>
+            <label class="campo-inline">
+              <span>Piso / Edificio:</span>
+              <select id="filtro-piso-mapa">
+                <option value="todos">Todos los niveles</option>
+                <option value="Planta Baja">Edificio B · Planta Baja</option>
+                <option value="Primer Piso">Edificio B · Primer Piso</option>
+                <option value="Segundo Piso">Edificio B · Segundo Piso</option>
+                <option value="Edificio C">Edificio C</option>
+              </select>
+            </label>
+          </div>
+          <div id="resumen-mapa" class="resumen-chip"></div>
+        </div>
+
+        <p class="ayuda-mapa">
+          Haz clic sobre cualquier salón o auditorio en el plano para abrir y editar su horario semanal (lunes a sábado).
+        </p>
+
+        <div class="marco-mapa">
+          <div id="contenedor-mapa-svg" class="contenedor-mapa-svg"></div>
+        </div>
+        <div id="tooltip-mapa" class="tooltip-mapa oculto" role="tooltip"></div>
+      </section>
+
+      <!-- VISTA 2: HORARIO POR SALÓN (LUNES A SÁBADO) -->
+      <section id="vista-horario" class="vista" aria-labelledby="tab-horario">
+        <div class="barra-herramientas-vista barra-horario">
+          <div class="controles-salon">
+            <button type="button" id="btn-volver-mapa" class="btn btn-secundario">
+              &larr; Volver al mapa
+            </button>
+            <button type="button" id="btn-salon-anterior" class="btn btn-icono" title="Salón anterior" aria-label="Salón anterior">
+              &#9664;
+            </button>
+            <label class="campo-inline">
+              <span>Salón:</span>
+              <select id="selector-salon"></select>
+            </label>
+            <button type="button" id="btn-salon-siguiente" class="btn btn-icono" title="Salón siguiente" aria-label="Salón siguiente">
+              &#9654;
+            </button>
+            <span id="info-salon-actual" class="insignia-ubicacion"></span>
+            <span id="badge-foro-salon" class="badge-foro oculto"></span>
+          </div>
+
+          <div class="controles-horario-acciones">
+            <label class="campo-inline">
+              <span>Bloques:</span>
+              <select id="selector-intervalo">
+                <option value="60">1 hora</option>
+                <option value="30">30 minutos</option>
+              </select>
+            </label>
+            <button type="button" id="btn-agregar-clase" class="btn btn-primario">
+              + Agregar clase
+            </button>
+          </div>
+        </div>
+
+        <div id="contenedor-cuadricula-horario" class="contenedor-cuadricula-horario"></div>
+      </section>
+
+      <!-- VISTA 3: VISTA GENERAL CONSOLIDADA -->
+      <section id="vista-general" class="vista" aria-labelledby="tab-general">
+        <div id="resumen-vista-general" class="tarjetas-resumen"></div>
+
+        <div class="barra-herramientas-vista barra-filtros-general">
+          <div class="rejilla-filtros">
+            <label class="campo-filtro">
+              <span>Salón</span>
+              <select id="filtro-general-salon">
+                <option value="todos">Todos los salones</option>
+              </select>
+            </label>
+            <label class="campo-filtro">
+              <span>Día</span>
+              <select id="filtro-general-dia">
+                <option value="todos">Todos los días</option>
+              </select>
+            </label>
+            <label class="campo-filtro">
+              <span>Licenciatura</span>
+              <select id="filtro-general-licenciatura">
+                <option value="todas">Todas</option>
+                <option value="medicina">Medicina (MED)</option>
+                <option value="nutricion">Nutrición (NUT)</option>
+                <option value="bioingenieria">Bioingeniería (BIO)</option>
+              </select>
+            </label>
+            <label class="campo-filtro">
+              <span>Maestro</span>
+              <input type="text" id="filtro-general-maestro" list="lista-maestros" placeholder="Filtrar maestro...">
+            </label>
+            <label class="campo-filtro">
+              <span>Materia</span>
+              <input type="text" id="filtro-general-materia" list="lista-materias" placeholder="Filtrar materia...">
+            </label>
+          </div>
+          <div class="acciones-filtros">
+            <button type="button" id="btn-limpiar-filtros-general" class="btn btn-secundario">
+              Limpiar filtros
+            </button>
+          </div>
+        </div>
+
+        <div class="contenedor-tabla-general">
+          <div id="contador-resultados-general" class="contador-resultados"></div>
+          <table class="tabla-general" id="tabla-vista-general">
+            <thead>
+              <tr>
+                <th>Salón</th>
+                <th>Día</th>
+                <th>Horario</th>
+                <th>Licenciatura</th>
+                <th>Materia</th>
+                <th>Maestro</th>
+                <th>Grupo</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="cuerpo-tabla-general"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL: CAPTURAR / EDITAR CLASE -->
+  <div id="modal-clase" class="modal-fondo oculto" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-clase">
+    <div class="modal-tarjeta">
+      <div class="modal-encabezado">
+        <h2 id="titulo-modal-clase">Agregar clase</h2>
+        <span id="badge-foro-modal" class="badge-foro badge-foro-inline oculto"></span>
+        <button type="button" id="btn-cerrar-modal-clase" class="btn-cerrar-modal" aria-label="Cerrar">&times;</button>
+      </div>
+
+      <form id="form-clase" novalidate>
+        <input type="hidden" id="campo-clase-id">
+
+        <div class="rejilla-formulario">
+          <label class="campo-formulario">
+            <span>Salón *</span>
+            <select id="campo-salon" required></select>
+          </label>
+
+          <label class="campo-formulario">
+            <span>Día *</span>
+            <select id="campo-dia" required></select>
+          </label>
+
+          <label class="campo-formulario">
+            <span>Hora de inicio *</span>
+            <select id="campo-hora-inicio" required></select>
+          </label>
+
+          <label class="campo-formulario">
+            <span>Hora de fin *</span>
+            <select id="campo-hora-fin" required></select>
+          </label>
+
+          <label class="campo-formulario campo-ancho">
+            <span>Materia *</span>
+            <input type="text" id="campo-materia" list="lista-materias" placeholder="Ej. Anatomía Humana" required autocomplete="off">
+          </label>
+
+          <label class="campo-formulario">
+            <span>Maestro *</span>
+            <input type="text" id="campo-maestro" list="lista-maestros" placeholder="Ej. Dr. Trujillo" required autocomplete="off">
+          </label>
+
+          <label class="campo-formulario">
+            <span>Grupo *</span>
+            <input type="text" id="campo-grupo" list="lista-grupos" placeholder="Ej. 101" required autocomplete="off">
+          </label>
+
+          <label class="campo-formulario campo-ancho">
+            <span>Licenciatura *</span>
+            <select id="campo-licenciatura" required>
+              <option value="medicina">Médico Cirujano (MED · Negro)</option>
+              <option value="nutricion">Nutrición (NUT · Verde)</option>
+              <option value="bioingenieria">Bioingeniería Médica (BIO · Azul)</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="alertas-validacion" class="alertas-validacion oculto" aria-live="polite"></div>
+
+        <div id="contenedor-confirmar-alerta" class="confirmar-alerta oculto">
+          <label class="casilla-confirmacion">
+            <input type="checkbox" id="checkbox-confirmar-alerta">
+            <span>Confirmo que revisé la alerta de maestro/grupo y deseo guardar esta asignación.</span>
+          </label>
+        </div>
+
+        <div class="modal-pie">
+          <button type="button" id="btn-eliminar-clase" class="btn btn-peligro oculto">
+            Eliminar clase
+          </button>
+          <div class="modal-pie-derecha">
+            <button type="button" id="btn-cancelar-modal-clase" class="btn btn-secundario">
+              Cancelar
+            </button>
+            <button type="submit" id="btn-guardar-clase" class="btn btn-primario">
+              Guardar clase
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIGURAR PERIODO O INICIAR NUEVO SEMESTRE -->
+  <div id="modal-version" class="modal-fondo oculto" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-version">
+    <div class="modal-tarjeta modal-pequeno">
+      <div class="modal-encabezado">
+        <h2 id="titulo-modal-version">Periodo o nuevo semestre</h2>
+        <button type="button" id="btn-cerrar-modal-version" class="btn-cerrar-modal" aria-label="Cerrar">&times;</button>
+      </div>
+      <form id="form-version">
+        <p id="descripcion-modal-version" class="texto-modal">
+          Todos los cambios se guardan automáticamente en esta computadora. Elige si deseas cambiar el nombre del periodo actual o iniciar un semestre en blanco.
+        </p>
+        <label class="campo-formulario">
+          <span>Nombre del periodo o semestre (ej. 2027-A, 2027-B) *</span>
+          <input type="text" id="campo-nombre-version" required placeholder="2027-A">
+        </label>
+
+        <fieldset class="grupo-opciones-periodo">
+          <legend>¿Qué deseas hacer con las clases actuales?</legend>
+          <label class="opcion-periodo">
+            <input type="radio" name="modo-periodo" value="conservar" checked>
+            <span>
+              <strong>Conservar clases actuales</strong>
+              <small>Solo actualiza el nombre del periodo en pantalla e impresión.</small>
+            </span>
+          </label>
+          <label class="opcion-periodo opcion-periodo-limpiar">
+            <input type="radio" name="modo-periodo" value="limpiar">
+            <span>
+              <strong>Iniciar semestre en blanco</strong>
+              <small>Borra todas las clases actuales para capturar un semestre nuevo desde cero.</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="modal-pie">
+          <div class="modal-pie-derecha">
+            <button type="button" id="btn-cancelar-version" class="btn btn-secundario">Cancelar</button>
+            <button type="submit" id="btn-confirmar-version" class="btn btn-primario">Guardar periodo</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Listas de autocompletado actualizadas dinámicamente -->
+  <datalist id="lista-materias"></datalist>
+  <datalist id="lista-maestros"></datalist>
+  <datalist id="lista-grupos"></datalist>
+
+  <!-- Notificaciones flotantes -->
+  <div id="contenedor-notificaciones" class="contenedor-notificaciones" aria-live="polite"></div>
+
+  <!-- Contenedor exclusivo para impresión (@media print) -->
+  <section id="area-impresion" class="area-impresion" aria-hidden="true"></section>
+</body>
+</html>

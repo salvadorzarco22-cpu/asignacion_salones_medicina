@@ -1,0 +1,20 @@
+{
+  "sistema": "asignacion_salones_medicina",
+  "version": "2027-A",
+  "ultimaModificacion": "2026-12-13T05:09:18.713Z",
+  "modificadoPor": "",
+  "intervaloMinutos": 60,
+  "clases": [
+    {
+      "id": "cls-mxldw84t-ceak7",
+      "salonId": "aula-4",
+      "dia": "Lunes",
+      "horaInicio": "07:00",
+      "horaFin": "08:00",
+      "materia": "Bioestadistica",
+      "maestro": "Laura",
+      "grupo": "01",
+      "licenciatura": "bioingenieria"
+    }
+  ]
+}

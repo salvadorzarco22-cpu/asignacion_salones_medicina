@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1984 1070" width="1984" height="1070" font-family="'Trebuchet MS', Verdana, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4faf6"/><stop offset="1" stop-color="#fff7de"/></linearGradient>
+<linearGradient id="aula" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9a62"/><stop offset="1" stop-color="#00693e"/></linearGradient>
+<linearGradient id="aud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3cf5b"/><stop offset="1" stop-color="#d4a017"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".45"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#00331f" flood-opacity=".3"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<rect x="0" y="0" width="1984" height="12" fill="#00693e"/><rect x="0" y="12" width="1984" height="5" fill="#d4a017"/>
+<text x="992.0" y="64" text-anchor="middle" font-size="40" font-weight="900" fill="#00693e" letter-spacing="3">EDIFICIO “B”</text>
+<rect x="932.0" y="74" width="120" height="5" rx="2.5" fill="#d4a017"/>
+<rect x="40" y="114" width="190" height="30" rx="15" fill="#00693e" stroke="#d4a017" stroke-width="2.5"/><text x="135.0" y="135" text-anchor="middle" font-size="16" font-weight="800" fill="#f3cf5b" letter-spacing="1.5">PLANTA BAJA</text>
+<g filter="url(#sh)"><rect x="40" y="160" width="218" height="110" rx="12" fill="url(#aud)" stroke="#8a6508" stroke-width="2"/>
+<rect x="40" y="160" width="218" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="127.0" y="238" width="44" height="32" rx="4" fill="#003f25" stroke="#001f12"/><line x1="149.0" y1="238" x2="149.0" y2="270" stroke="#001f12"/>
+<rect x="49" y="194" width="200" height="42" rx="8" fill="#fffdf2" stroke="#8a6508" stroke-width="1.5"/>
+<text x="149.0" y="213" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Auditorio</text>
+<text x="149.0" y="227" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">“Generación 74”</text>
+<g filter="url(#sh)"><rect x="264" y="160" width="218" height="110" rx="12" fill="url(#aud)" stroke="#8a6508" stroke-width="2"/>
+<rect x="264" y="160" width="218" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="351.0" y="238" width="44" height="32" rx="4" fill="#003f25" stroke="#001f12"/><line x1="373.0" y1="238" x2="373.0" y2="270" stroke="#001f12"/>
+<rect x="273" y="194" width="200" height="42" rx="8" fill="#fffdf2" stroke="#8a6508" stroke-width="1.5"/>
+<text x="373.0" y="213" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Auditorio</text>
+<text x="373.0" y="227" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">“Dr. José Mejía Rosas”</text>
+<g filter="url(#sh)"><rect x="488" y="160" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="488" y="160" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="528.0" y="236" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="548.0" cy="253" r="2.2" fill="#003f25"/>
+<rect x="497" y="194" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="541.0" y="213" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 1</text>
+<g filter="url(#sh)"><rect x="600" y="160" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="600" y="160" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="640.0" y="236" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="660.0" cy="253" r="2.2" fill="#003f25"/>
+<rect x="609" y="194" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="653.0" y="213" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 2</text>
+<g filter="url(#sh)"><rect x="712" y="160" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="712" y="160" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="752.0" y="236" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="772.0" cy="253" r="2.2" fill="#003f25"/>
+<rect x="721" y="194" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="765.0" y="213" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 3</text>
+<g filter="url(#sh)"><rect x="824" y="160" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="824" y="160" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="864.0" y="236" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="884.0" cy="253" r="2.2" fill="#003f25"/>
+<rect x="833" y="194" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="877.0" y="213" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 4</text>
+<g filter="url(#sh)"><rect x="936" y="160" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="936" y="160" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="976.0" y="236" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="996.0" cy="253" r="2.2" fill="#003f25"/>
+<rect x="945" y="194" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="989.0" y="213" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 5</text>
+<rect x="40" y="280" width="1002" height="14" rx="7" fill="#e6e0cc"/><line x1="50" y1="287" x2="1032" y2="287" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="40" y="334" width="190" height="30" rx="15" fill="#00693e" stroke="#d4a017" stroke-width="2.5"/><text x="135.0" y="355" text-anchor="middle" font-size="16" font-weight="800" fill="#f3cf5b" letter-spacing="1.5">PRIMER PISO</text>
+<g filter="url(#sh)"><rect x="40" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="40" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="80.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="100.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="49" y="414" width="88" height="42" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="93.0" y="433" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Aula</text>
+<text x="93.0" y="447" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Digital 1</text>
+<g filter="url(#sh)"><rect x="152" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="152" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="192.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="212.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="161" y="414" width="88" height="42" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="205.0" y="433" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Aula</text>
+<text x="205.0" y="447" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Digital 2</text>
+<g filter="url(#sh)"><rect x="264" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="264" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="304.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="324.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="273" y="414" width="88" height="42" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="317.0" y="433" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Aula</text>
+<text x="317.0" y="447" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Digital 3</text>
+<g filter="url(#sh)"><rect x="376" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="376" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="416.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="436.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="385" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="429.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 6B</text>
+<g filter="url(#sh)"><rect x="488" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="488" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="528.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="548.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="497" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="541.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 6</text>
+<g filter="url(#sh)"><rect x="600" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="600" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="640.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="660.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="609" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="653.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 7</text>
+<g filter="url(#sh)"><rect x="712" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="712" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="752.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="772.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="721" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="765.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 8</text>
+<g filter="url(#sh)"><rect x="824" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="824" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="864.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="884.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="833" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="877.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 9</text>
+<g filter="url(#sh)"><rect x="936" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="936" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="976.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="996.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="945" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="989.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 10</text>
+<g filter="url(#sh)"><rect x="1048" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1048" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1088.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1108.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="1057" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1101.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 11</text>
+<g filter="url(#sh)"><rect x="1160" y="380" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1160" y="380" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1200.0" y="456" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1220.0" cy="473" r="2.2" fill="#003f25"/>
+<rect x="1169" y="414" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1213.0" y="433" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 12</text>
+<rect x="40" y="500" width="1226" height="14" rx="7" fill="#e6e0cc"/><line x1="50" y1="507" x2="1256" y2="507" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="40" y="554" width="190" height="30" rx="15" fill="#00693e" stroke="#d4a017" stroke-width="2.5"/><text x="135.0" y="575" text-anchor="middle" font-size="16" font-weight="800" fill="#f3cf5b" letter-spacing="1.5">SEGUNDO PISO</text>
+<g filter="url(#sh)"><rect x="40" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="40" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="80.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="100.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="49" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="93.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 13</text>
+<g filter="url(#sh)"><rect x="152" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="152" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="192.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="212.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="161" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="205.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 14</text>
+<g filter="url(#sh)"><rect x="264" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="264" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="304.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="324.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="273" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="317.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 15</text>
+<g filter="url(#sh)"><rect x="376" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="376" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="416.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="436.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="385" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="429.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 16</text>
+<g filter="url(#sh)"><rect x="488" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="488" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="528.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="548.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="497" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="541.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 17</text>
+<g filter="url(#sh)"><rect x="600" y="600" width="218" height="110" rx="12" fill="url(#aud)" stroke="#8a6508" stroke-width="2"/>
+<rect x="600" y="600" width="218" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="687.0" y="678" width="44" height="32" rx="4" fill="#003f25" stroke="#001f12"/><line x1="709.0" y1="678" x2="709.0" y2="710" stroke="#001f12"/>
+<rect x="609" y="628" width="200" height="56" rx="8" fill="#fffdf2" stroke="#8a6508" stroke-width="1.5"/>
+<text x="709.0" y="647" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Auditorio</text>
+<text x="709.0" y="661" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">“Dr. Maximiliano</text>
+<text x="709.0" y="675" text-anchor="middle" font-size="11.5" font-weight="800" fill="#003f25">Ruiz Castañeda”</text>
+<g filter="url(#sh)"><rect x="824" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="824" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="864.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="884.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="833" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="877.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 18B</text>
+<g filter="url(#sh)"><rect x="936" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="936" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="976.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="996.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="945" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="989.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 18</text>
+<g filter="url(#sh)"><rect x="1048" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1048" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1088.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1108.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1057" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1101.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 19B</text>
+<g filter="url(#sh)"><rect x="1160" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1160" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1200.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1220.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1169" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1213.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 19</text>
+<g filter="url(#sh)"><rect x="1272" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1272" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1312.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1332.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1281" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1325.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 20</text>
+<g filter="url(#sh)"><rect x="1384" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1384" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1424.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1444.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1393" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1437.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 21</text>
+<g filter="url(#sh)"><rect x="1496" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1496" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1536.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1556.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1505" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1549.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 22</text>
+<g filter="url(#sh)"><rect x="1608" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1608" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1648.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1668.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1617" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1661.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 23</text>
+<g filter="url(#sh)"><rect x="1720" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1720" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1760.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1780.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1729" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1773.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 24</text>
+<g filter="url(#sh)"><rect x="1832" y="600" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="1832" y="600" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="1872.0" y="676" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="1892.0" cy="693" r="2.2" fill="#003f25"/>
+<rect x="1841" y="634" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="1885.0" y="653" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 25</text>
+<rect x="40" y="720" width="1898" height="14" rx="7" fill="#e6e0cc"/><line x1="50" y1="727" x2="1928" y2="727" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="40" y="800" width="1904" height="4" rx="2" fill="#d4a017" opacity=".6"/>
+<text x="992.0" y="860" text-anchor="middle" font-size="40" font-weight="900" fill="#00693e" letter-spacing="3">EDIFICIO “C”</text><rect x="932.0" y="870" width="120" height="5" rx="2.5" fill="#d4a017"/>
+<g filter="url(#sh)"><rect x="939.0" y="900" width="106" height="110" rx="12" fill="url(#aula)" stroke="#003f25" stroke-width="2"/>
+<rect x="939.0" y="900" width="106" height="55.0" rx="12" fill="url(#roof)"/></g>
+<rect x="979.0" y="976" width="26" height="34" rx="4" fill="#d4a017" stroke="#8a6508" stroke-width="1.5"/><circle cx="999.0" cy="993" r="2.2" fill="#003f25"/>
+<rect x="948.0" y="934" width="88" height="28" rx="8" fill="#fffdf2" stroke="#003f25" stroke-width="1.5"/>
+<text x="992.0" y="953" text-anchor="middle" font-size="13" font-weight="800" fill="#003f25">Aula 28</text>
+<rect x="919.0" y="1020" width="146" height="14" rx="7" fill="#e6e0cc"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplY2RhMjQ5Yy1mN2FlLTQyY2ItODhkNS03Mjg2YmZmOTUzMGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJRE9SEZdWHmJIxRI0EzxB0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4YmRkNWU1OC1lNGVmLTQ1ZWYtYTA5MS1kOGE3Y2ZlZmY0MDRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4kewWljSdB95o/FBlbUjkwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6sqz06Zes2r4xYs1qvDjLq7HydPm4Xxe0p/rZnt6xxqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHVmzfxnopzHVdNfEAHNleAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYII0LPahUsYdKCTB9eIoy1LLv5XXR62Y0P+uCmEd/q6WoZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GV6NZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVjZGEyNDljLWY3YWUtNDJjYi04OGQ1LTcyODZiZmY5NTMwYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMyMzgzODI4LTdkZmQtNGEyZC04YTY1LWQ5ODY0ZWEzNTc5ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDqyrPTpl6zavjFizWq8OMursfJ0+bhfF7Sn+tme3rHGqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggvVShH3lXzLq4aDDSskqHO5rMUXKpewzlZdf+nab0UoCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZFE35I19Y0qpGn4o1gp8POYGXuwtVVFYctOBIaoB5DF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGRHQznZhKoodUrZG4P3QOAir133fIN+fzdaqUziRqvMJIft5aLFJBa8jlYIBK0tzeja0+zAHlkylC+rGzNNuwM=</c2pa:manifest></metadata></svg>

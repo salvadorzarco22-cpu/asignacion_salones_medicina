@@ -1,0 +1,230 @@
+/* ==========================================================================
+   base.css - Variables globales, paleta institucional y estilos base
+   ========================================================================== */
+
+:root {
+  /* Paleta institucional de la Facultad */
+  --color-institucional: #00693e;
+  --color-institucional-oscuro: #004d2d;
+  --color-institucional-suave: #e9f5ee;
+  --color-dorado: #d4a017;
+  --color-dorado-claro: #f3cf5b;
+
+  /* Colores obligatorios por Licenciatura */
+  --color-med: #1a1a1a;
+  --color-med-fondo: #f0f0f0;
+  --color-nut: #1b7a43;
+  --color-nut-fondo: #e8f5ee;
+  --color-bio: #1565c0;
+  --color-bio-fondo: #e8f1fc;
+
+  /* Superficies y texto */
+  --fondo-app: #f4f6f5;
+  --fondo-tarjeta: #ffffff;
+  --fondo-sutil: #f9fafb;
+  --texto-principal: #1f2933;
+  --texto-secundario: #52606d;
+  --borde-suave: #d9e2ec;
+  --borde-medio: #bcccdc;
+
+  /* Estados de validación y botones */
+  --color-error: #b91c1c;
+  --color-error-fondo: #fef2f2;
+  --color-alerta: #b45309;
+  --color-alerta-fondo: #fffbeb;
+  --color-exito: #15803d;
+  --color-exito-fondo: #f0fdf4;
+
+  /* Sombras y radios */
+  --sombra-suave: 0 2px 6px rgba(15, 23, 42, 0.08);
+  --sombra-media: 0 10px 25px rgba(15, 23, 42, 0.14);
+  --radio-pequeno: 6px;
+  --radio-medio: 10px;
+  --radio-grande: 14px;
+
+  /* Tipografía */
+  --fuente-principal: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--fuente-principal);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--texto-principal);
+  background-color: var(--fondo-app);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.oculto {
+  display: none !important;
+}
+
+/* Botones reutilizables */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radio-pequeno);
+  border: 1px solid transparent;
+  font-weight: 600;
+  font-size: 13px;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primario {
+  background-color: var(--color-institucional);
+  color: #ffffff;
+}
+
+.btn-primario:hover {
+  background-color: var(--color-institucional-oscuro);
+}
+
+.btn-secundario {
+  background-color: #ffffff;
+  color: var(--texto-principal);
+  border-color: var(--borde-medio);
+}
+
+.btn-secundario:hover {
+  background-color: #f1f5f9;
+}
+
+.btn-acento {
+  background-color: #fff8e1;
+  color: #7c5800;
+  border-color: #e0b94a;
+}
+
+.btn-acento:hover {
+  background-color: #fef0c3;
+}
+
+.btn-impresion {
+  background-color: #1f2933;
+  color: #ffffff;
+}
+
+.btn-impresion:hover {
+  background-color: #0f172a;
+}
+
+.btn-impresion-secundario {
+  background-color: #f8fafc;
+  color: #1f2933;
+  border-color: #94a3b8;
+}
+
+.btn-impresion-secundario:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-peligro {
+  background-color: var(--color-error);
+  color: #ffffff;
+}
+
+.btn-peligro:hover {
+  background-color: #991b1b;
+}
+
+.btn-icono {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background-color: #ffffff;
+  border-color: var(--borde-medio);
+  color: var(--texto-principal);
+}
+
+.btn-icono:hover {
+  background-color: #f1f5f9;
+}
+
+.btn-enlace {
+  background: none;
+  border: none;
+  color: inherit;
+  text-decoration: underline;
+  font-weight: 600;
+  padding: 2px 6px;
+}
+
+/* Etiquetas de licenciatura */
+.etiqueta-licenciatura {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.etiqueta-licenciatura.lic-medicina {
+  background-color: var(--color-med);
+}
+
+.etiqueta-licenciatura.lic-nutricion {
+  background-color: var(--color-nut);
+}
+
+.etiqueta-licenciatura.lic-bioingenieria {
+  background-color: var(--color-bio);
+}
+
+.muestra-color {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+
+.color-med {
+  background-color: var(--color-med);
+}
+
+.color-nut {
+  background-color: var(--color-nut);
+}
+
+.color-bio {
+  background-color: var(--color-bio);
+}

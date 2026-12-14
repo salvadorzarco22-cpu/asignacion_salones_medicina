@@ -1,0 +1,97 @@
+{
+  "sistema": "asignacion_salones_medicina",
+  "version": "2027-A",
+  "ultimaModificacion": "2026-12-12T10:00:00.000Z",
+  "modificadoPor": "Secretaría Académica",
+  "intervaloMinutos": 60,
+  "clases": [
+    {
+      "id": "cls-ej-01",
+      "salonId": "aula-1",
+      "dia": "Lunes",
+      "horaInicio": "08:00",
+      "horaFin": "10:00",
+      "materia": "Anatomía Humana",
+      "maestro": "Dr. Trujillo",
+      "grupo": "101",
+      "licenciatura": "medicina"
+    },
+    {
+      "id": "cls-ej-02",
+      "salonId": "aula-1",
+      "dia": "Miércoles",
+      "horaInicio": "08:00",
+      "horaFin": "10:00",
+      "materia": "Anatomía Humana",
+      "maestro": "Dr. Trujillo",
+      "grupo": "101",
+      "licenciatura": "medicina"
+    },
+    {
+      "id": "cls-ej-03",
+      "salonId": "aula-1",
+      "dia": "Martes",
+      "horaInicio": "10:00",
+      "horaFin": "12:00",
+      "materia": "Nutriología Clínica",
+      "maestro": "Mtra. Hernández",
+      "grupo": "201",
+      "licenciatura": "nutricion"
+    },
+    {
+      "id": "cls-ej-04",
+      "salonId": "aula-2",
+      "dia": "Lunes",
+      "horaInicio": "10:00",
+      "horaFin": "12:00",
+      "materia": "Bioinstrumentación I",
+      "maestro": "Ing. Morales",
+      "grupo": "301",
+      "licenciatura": "bioingenieria"
+    },
+    {
+      "id": "cls-ej-05",
+      "salonId": "aula-2",
+      "dia": "Jueves",
+      "horaInicio": "08:30",
+      "horaFin": "10:00",
+      "materia": "Procesamiento de Señales Biomédicas",
+      "maestro": "Ing. Morales",
+      "grupo": "301",
+      "licenciatura": "bioingenieria"
+    },
+    {
+      "id": "cls-ej-06",
+      "salonId": "auditorio-gen74",
+      "dia": "Viernes",
+      "horaInicio": "12:00",
+      "horaFin": "14:00",
+      "materia": "Salud Pública y Epidemiología",
+      "maestro": "Dra. Mendoza",
+      "grupo": "102",
+      "licenciatura": "medicina"
+    },
+    {
+      "id": "cls-ej-07",
+      "salonId": "aula-digital-1",
+      "dia": "Martes",
+      "horaInicio": "14:00",
+      "horaFin": "16:00",
+      "materia": "Evaluación del Estado Nutricio",
+      "maestro": "Mtra. Hernández",
+      "grupo": "202",
+      "licenciatura": "nutricion"
+    },
+    {
+      "id": "cls-ej-08",
+      "salonId": "aula-28",
+      "dia": "Sábado",
+      "horaInicio": "09:00",
+      "horaFin": "12:00",
+      "materia": "Seminario de Casos Clínicos",
+      "maestro": "Dr. Trujillo",
+      "grupo": "501",
+      "licenciatura": "medicina"
+    }
+  ]
+}
